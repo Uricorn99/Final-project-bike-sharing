@@ -1,0 +1,21 @@
+{
+  "best_params": {
+    "learning_rate": 0.08,
+    "max_depth": 3,
+    "n_estimators": 200,
+    "subsample": 0.8
+  },
+  "best_cv_rmse": 1182.9533813476562,
+  "holdout_metrics": {
+    "MAE": 727.9437255859375,
+    "RMSE": 954.9608957962624,
+    "R2": 0.7417109608650208
+  },
+  "phase4_holdout_metrics": {
+    "MAE": 864.604248046875,
+    "RMSE": 1066.346039051114,
+    "R2": 0.6774411201477051
+  },
+  "n_cv_splits": 5,
+  "grid_combinations": 54
+}

@@ -1,0 +1,11 @@
+# 資料處理核心
+pandas==3.0.3
+numpy==2.4.6
+
+# 視覺化
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# 機器學習與建模
+scikit-learn==1.9.0
+xgboost==3.2.0

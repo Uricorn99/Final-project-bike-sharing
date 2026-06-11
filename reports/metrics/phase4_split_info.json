@@ -1,0 +1,9 @@
+{
+  "total_rows": 730,
+  "train_size": 584,
+  "test_size": 146,
+  "train_start": "2018-01-01",
+  "train_end": "2019-08-07",
+  "test_start": "2019-08-08",
+  "test_end": "2019-12-31"
+}

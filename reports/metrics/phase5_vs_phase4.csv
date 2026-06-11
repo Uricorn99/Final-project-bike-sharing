@@ -1,0 +1,3 @@
+Stage,MAE,RMSE,R2
+"Phase 4 — XGBoost (no lag, default)",864.6042,1066.346,0.6774
+Phase 5 — XGBoost (lag + tuned),727.9437,954.9609,0.7417
